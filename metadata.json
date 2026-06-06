@@ -1,0 +1,6 @@
+{
+  "name": "Pocket Companion",
+  "description": "A high-end, premium virtual pet simulation experience with next-gen graphics.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
